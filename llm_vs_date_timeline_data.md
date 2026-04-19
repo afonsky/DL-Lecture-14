@@ -1,0 +1,217 @@
+- [2017-06-12] Transformer
+- [2018-02-15] ELMo
+- [2018-06-11] GPT-1
+- [2018-10-11] BERT
+- [2019-02-14] GPT-2
+- [2019-07-26] RoBERTa
+- [2019-10-23] T5
+- [2020-05-28] GPT-3
+- [2020-06-30] GShard
+- [2021-01-11] Switch Transformer
+- [2021-02-25] HyperCLOVA
+- [2021-03-21] GPT-Neo
+- [2021-06-09] GPT-J
+- [2021-08-10] Codex
+- [2021-10-11] Megatron-Turing NLG
+- [2021-12-08] Gopher
+- [2022-01-20] LaMDA
+- [2022-01-27] InstructGPT
+- [2022-03-29] Chinchilla
+- [2022-04-04] PaLM
+- [2022-04-14] GPT-NeoX
+- [2022-05-03] OPT
+- [2022-06-15] ChatGLM
+- [2022-07-06] BLOOM
+- [2022-10-20] Flan-T5
+- [2022-11-30] ChatGPT
+- [2023-02-24] LLaMA
+- [2023-03-13] Alpaca
+- [2023-03-14] GPT-4
+- [2023-03-14] Claude 1
+- [2023-03-30] Vicuna
+- [2023-04-19] StableLM
+- [2023-05-04] StarCoder
+- [2023-05-05] MPT-7B
+- [2023-05-10] PaLM 2
+- [2023-05-25] Falcon
+- [2023-06-05] Orca
+- [2023-06-15] Baichuan-7B
+- [2023-06-22] Inflection-1
+- [2023-06-25] ChatGLM2
+- [2023-07-11] Claude 2
+- [2023-07-18] LLaMA 2
+- [2023-08-24] Code LLaMA
+- [2023-08-24] HyperCLOVA X
+- [2023-08-26] WizardCoder
+- [2023-09-06] Baichuan 2
+- [2023-09-25] Qwen
+- [2023-09-27] Mistral 7B
+- [2023-10-25] Zephyr
+- [2023-10-27] ChatGLM3
+- [2023-11-02] Yi
+- [2023-11-13] Nous Hermes 2
+- [2023-11-21] Orca 2
+- [2023-11-22] Inflection-2
+- [2023-12-06] Gemini 1.0
+- [2023-12-11] Mixtral 8x7B
+- [2023-12-12] Phi-2
+- [2023-12-13] SOLAR 10.7B
+- [2024-02-08] Gemini 1.0 Ultra
+- [2024-02-15] Gemini 1.5 Pro
+- [2024-02-21] Gemma
+- [2024-02-26] Mistral Large
+- [2024-02-26] Mistral Small
+- [2024-03-04] Claude 3
+- [2024-03-07] Inflection-2.5
+- [2024-03-17] Grok-1
+- [2024-03-27] DBRX
+- [2024-03-28] Jamba
+- [2024-04-04] Command R+
+- [2024-04-15] Reka Core
+- [2024-04-15] WizardLM-2
+- [2024-04-17] Mixtral 8x22B
+- [2024-04-18] Llama 3
+- [2024-04-23] Phi-3
+- [2024-04-24] Snowflake Arctic
+- [2024-05-07] DeepSeek V2
+- [2024-05-13] GPT-4o
+- [2024-05-29] Codestral
+- [2024-06-05] GLM-4
+- [2024-06-07] Qwen2
+- [2024-06-14] Nemotron-4 340B
+- [2024-06-16] Mamba Codestral 7B
+- [2024-06-17] DeepSeek Coder V2
+- [2024-06-20] Claude 3.5 Sonnet
+- [2024-06-27] Gemma 2
+- [2024-07-03] InternLM 2.5
+- [2024-07-18] Mistral NeMo
+- [2024-07-23] Llama 3.1
+- [2024-07-24] Mistral Large 2
+- [2024-08-13] Grok-2
+- [2024-08-22] Jamba 1.5
+- [2024-09-12] o1-preview
+- [2024-09-17] Pixtral 12B
+- [2024-09-18] Mistral Small 2409
+- [2024-09-19] Qwen2.5
+- [2024-10-01] Yi-Lightning
+- [2024-10-09] Palmyra X 004
+- [2024-10-11] Inflection 3
+- [2024-10-15] GLM-4-Voice
+- [2024-10-16] Ministral
+- [2024-11-01] SmolLM2
+- [2024-11-17] Pixtral Large
+- [2024-11-20] OLMo 2
+- [2024-11-21] SOLAR Pro
+- [2024-12-03] Amazon Nova
+- [2024-12-05] o1-pro
+- [2024-12-06] Llama 3.3
+- [2024-12-09] EXAONE 3.5
+- [2024-12-11] Gemini 2.0 Flash
+- [2024-12-12] Phi-4
+- [2024-12-17] Falcon 3
+- [2024-12-19] Gemini 2.0 Flash Thinking
+- [2024-12-26] DeepSeek V3
+- [2025-01-15] Mistral Small 3.0
+- [2025-01-20] DeepSeek R1
+- [2025-02-11] Perplexity Sonar
+- [2025-02-17] Grok-3
+- [2025-02-24] Claude 3.7 Sonnet
+- [2025-02-26] Mercury
+- [2025-02-27] GPT-4.5
+- [2025-03-05] QwQ-32B
+- [2025-03-11] Mistral Small 3.1
+- [2025-03-12] Gemma 3
+- [2025-03-13] Command A
+- [2025-03-18] Nemotron Ultra
+- [2025-03-25] Gemini 2.5 Pro
+- [2025-04-05] Llama 4
+- [2025-04-14] GPT-4.1
+- [2025-04-16] o3
+- [2025-04-16] o4-mini
+- [2025-04-25] Zhipu GLM-4.1V
+- [2025-04-29] Qwen3
+- [2025-05-14] Mistral Medium 3
+- [2025-05-20] Gemini 2.5 Flash
+- [2025-05-20] Falcon H1
+- [2025-05-21] Devstral
+- [2025-05-22] Claude 4 Opus
+- [2025-05-22] Claude 4 Sonnet
+- [2025-06-01] MiniMax-M1
+- [2025-06-05] Gemini 2.5 Pro (06-05)
+- [2025-06-05] Magistral Small
+- [2025-06-06] dots.llm1
+- [2025-06-10] GPT-o3 Pro
+- [2025-06-10] Magistral Medium
+- [2025-06-15] Seed 1.6
+- [2025-06-26] Gemma 3n
+- [2025-06-27] Hunyuan A13B
+- [2025-06-30] ERNIE 4.5
+- [2025-07-10] LFM2
+- [2025-07-10] Magistral Small 1.1
+- [2025-07-10] Magistral Medium 1.1
+- [2025-07-10] Magistral Medium 1.1
+- [2025-07-11] Grok 4
+- [2025-07-11] Kimi K2
+- [2025-07-22] Qwen3 Coder
+- [2025-07-25] Gemini 2.5 Flash (07-25)
+- [2025-07-28] GLM-4.5
+- [2025-07-28] GLM-4.5 Air
+- [2025-07-29] Claude 4.5 Sonnet
+- [2025-08-05] Claude Opus 4.1
+- [2025-08-05] GPT-OSS
+- [2025-08-07] GPT-5
+- [2025-08-11] GLM-4.5V
+- [2025-08-21] DeepSeek V3.1
+- [2025-08-28] Hermes 4
+- [2025-09-01] Magistral Small 1.2
+- [2025-09-01] Magistral Medium 1.2
+- [2025-09-10] Qwen3-Next
+- [2025-10-02] Granite 4.0
+- [2025-10-09] GLM-4.6
+- [2025-10-23] MiniMax M2
+- [2025-10-28] Alice AI 1.0
+- [2025-10-31] Amazon Nova Premier
+- [2025-11-06] Kimi K2.5
+- [2025-11-12] GPT-5.1
+- [2025-11-17] Grok 4.1
+- [2025-11-18] Gemini 3 Pro
+- [2025-11-18] Gemini 3 Deep Think
+- [2025-11-19] Cogito v2.1
+- [2025-11-20] OLMo 3
+- [2025-11-24] Claude Opus 4.5
+- [2025-12-01] GLM-4.7
+- [2025-12-01] DeepSeek V3.2
+- [2025-12-02] Mistral Large 3
+- [2025-12-02] Nova 2
+- [2025-12-02] Ministral 3
+- [2025-12-09] Devstral 2
+- [2025-12-09] Devstral Small 2
+- [2025-12-11] GPT-5.2
+- [2025-12-16] MiMo V2 Flash
+- [2025-12-16] Molmo 2
+- [2025-12-17] Gemini 3 Flash
+- [2025-12-31] SOLAR 102B
+- [2026-01-15] Sarvam-2B
+- [2026-01-27] Qwen3-Max-Thinking
+- [2026-01-27] Trinity Large
+- [2026-02-01] Step-3.5-Flash
+- [2026-02-05] Claude Opus 4.6
+- [2026-02-05] GPT-5.3-Codex
+- [2026-02-08] MiniCPM-o 4.5
+- [2026-02-11] GLM-5
+- [2026-02-12] MiniMax M2.5
+- [2026-02-14] Qwen 3.5
+- [2026-02-17] Grok 4.2
+- [2026-02-17] Claude Sonnet 4.6
+- [2026-02-17] Param-2
+- [2026-02-19] Gemini 3.1 Pro
+- [2026-02-18] Sarvam-1
+- [2026-03-05] GPT-5.4
+- [2026-03-18] MiMo-V2-Pro
+- [2026-04-02] Gemma 4
+- [2026-04-07] GLM-5.1
+- [2026-04-16] Claude Opus 4.7
+- [2026-04-17] Grok 4.3 Beta
+- [2026-04-17] Grok 4.3 Beta
+- [2026-04-17] Qwen3.6
+- [2026-04-17] Claude Design
